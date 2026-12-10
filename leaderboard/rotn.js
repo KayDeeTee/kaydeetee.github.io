@@ -153,6 +153,11 @@ var all_charts = {
 	"DLCJuniper03":{ "name": "Ghost"},
 	"DLCJuniper04":{ "name": "The Future"},
 	"DLCJuniper05":{ "name": "When I'm With You"},
+	"DLCUbe01":{ "name": "I I I"},
+	"DLCUbe03":{ "name": "もぐもぐYUMMY！"},
+	"DLCUbe04":{ "name": "The Grim Reaper is a Live-Streamer"},
+	"DLCUbe05":{ "name": "POP-TALK"},
+	"DLCUbe06":{ "name": "PSYCHO"},
 }
 
 var custom_name_styles = {
