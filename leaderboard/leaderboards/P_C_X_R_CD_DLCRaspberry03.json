@@ -702,14 +702,22 @@
                 {
                     "goods": 0,
                     "greats": 0,
-                    "misses": 1,
+                    "misses": 0,
                     "mult": 4,
                     "oks": 0,
-                    "perfects": 83
+                    "perfects": 183
+                },
+                {
+                    "goods": 0,
+                    "greats": 0,
+                    "misses": 1,
+                    "mult": 8,
+                    "oks": 0,
+                    "perfects": 5
                 }
             ],
-            "average": 0.0035,
-            "base_score": 44289,
+            "average": -0.0007,
+            "base_score": 80586,
             "cheated": false,
             "create_epoch": 1783374483677,
             "dnf": true,
@@ -747,32 +755,43 @@
                     "InputRatingCountPairs": [
                         {
                             "InputRating": "Perfect",
-                            "NumberOfInputs": 83
+                            "NumberOfInputs": 183
+                        }
+                    ],
+                    "MultiplierValue": 4
+                },
+                {
+                    "InputRatingCountPairs": [
+                        {
+                            "InputRating": "Perfect",
+                            "NumberOfInputs": 5
                         },
                         {
                             "InputRating": "Miss",
                             "NumberOfInputs": 1
                         }
                     ],
-                    "MultiplierValue": 4
+                    "MultiplierValue": 8
                 }
             ],
-            "max_combo": 113,
+            "max_combo": 218,
             "pfc": false,
             "player_id": "45e1cde8-7336-45d7-9bfc-0e72f0627bf4",
             "player_name": "Zyruvias",
-            "score": 21767,
+            "score": 46200,
             "total_goods": 0,
             "total_greats": 0,
             "total_misses": 1,
             "total_oks": 0,
-            "total_perfects": 113,
-            "update_epoch": 1796058967279,
-            "vibe_chains_hit": 0,
+            "total_perfects": 218,
+            "update_epoch": 1797459147812,
+            "vibe_chains_hit": 1,
             "vibe_chains_missed": 0,
-            "vibe_duration": 0,
-            "vibe_times": [],
-            "vibes": 0
+            "vibe_duration": 0.7832,
+            "vibe_times": [
+                114.4563
+            ],
+            "vibes": 1
         },
         {
             "InputMults": [
