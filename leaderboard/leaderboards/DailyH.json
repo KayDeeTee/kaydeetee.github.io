@@ -5,71 +5,71 @@
         {
             "InputMults": [
                 {
-                    "goods": 1,
-                    "greats": 2,
-                    "misses": 0,
+                    "goods": 0,
+                    "greats": 8,
+                    "misses": 1,
                     "mult": 1,
                     "oks": 2,
-                    "perfects": 15
+                    "perfects": 32
                 },
                 {
                     "goods": 0,
-                    "greats": 2,
+                    "greats": 4,
                     "misses": 0,
                     "mult": 2,
                     "oks": 0,
-                    "perfects": 18
+                    "perfects": 36
                 },
                 {
-                    "goods": 1,
-                    "greats": 1,
+                    "goods": 0,
+                    "greats": 3,
                     "misses": 0,
                     "mult": 3,
                     "oks": 0,
-                    "perfects": 18
-                },
-                {
-                    "goods": 3,
-                    "greats": 92,
-                    "misses": 0,
-                    "mult": 4,
-                    "oks": 1,
-                    "perfects": 463
+                    "perfects": 37
                 },
                 {
                     "goods": 1,
-                    "greats": 14,
+                    "greats": 26,
+                    "misses": 1,
+                    "mult": 4,
+                    "oks": 1,
+                    "perfects": 341
+                },
+                {
+                    "goods": 0,
+                    "greats": 7,
                     "misses": 0,
                     "mult": 8,
                     "oks": 0,
-                    "perfects": 63
+                    "perfects": 94
                 }
             ],
-            "average": 0.0123,
-            "base_score": 232101,
+            "average": -0.0014,
+            "base_score": 198135,
             "cheated": false,
-            "create_epoch": 1798155474532,
+            "create_epoch": 1798235219378,
             "dnf": false,
             "fc": false,
-            "holds_hit": 61,
+            "holds_hit": 163,
             "input_ratings": [
                 {
                     "InputRatingCountPairs": [
                         {
                             "InputRating": "Perfect",
-                            "NumberOfInputs": 15
+                            "NumberOfInputs": 32
                         },
                         {
                             "InputRating": "Great",
-                            "NumberOfInputs": 2
-                        },
-                        {
-                            "InputRating": "Good",
-                            "NumberOfInputs": 1
+                            "NumberOfInputs": 8
                         },
                         {
                             "InputRating": "Ok",
                             "NumberOfInputs": 2
+                        },
+                        {
+                            "InputRating": "Miss",
+                            "NumberOfInputs": 1
                         }
                     ],
                     "MultiplierValue": 1
@@ -78,11 +78,11 @@
                     "InputRatingCountPairs": [
                         {
                             "InputRating": "Perfect",
-                            "NumberOfInputs": 18
+                            "NumberOfInputs": 36
                         },
                         {
                             "InputRating": "Great",
-                            "NumberOfInputs": 2
+                            "NumberOfInputs": 4
                         }
                     ],
                     "MultiplierValue": 2
@@ -91,15 +91,11 @@
                     "InputRatingCountPairs": [
                         {
                             "InputRating": "Perfect",
-                            "NumberOfInputs": 18
+                            "NumberOfInputs": 37
                         },
                         {
                             "InputRating": "Great",
-                            "NumberOfInputs": 1
-                        },
-                        {
-                            "InputRating": "Good",
-                            "NumberOfInputs": 1
+                            "NumberOfInputs": 3
                         }
                     ],
                     "MultiplierValue": 3
@@ -108,18 +104,22 @@
                     "InputRatingCountPairs": [
                         {
                             "InputRating": "Perfect",
-                            "NumberOfInputs": 463
+                            "NumberOfInputs": 341
                         },
                         {
                             "InputRating": "Great",
-                            "NumberOfInputs": 92
+                            "NumberOfInputs": 26
                         },
                         {
                             "InputRating": "Good",
-                            "NumberOfInputs": 3
+                            "NumberOfInputs": 1
                         },
                         {
                             "InputRating": "Ok",
+                            "NumberOfInputs": 1
+                        },
+                        {
+                            "InputRating": "Miss",
                             "NumberOfInputs": 1
                         }
                     ],
@@ -129,11 +129,195 @@
                     "InputRatingCountPairs": [
                         {
                             "InputRating": "Perfect",
-                            "NumberOfInputs": 63
+                            "NumberOfInputs": 94
                         },
                         {
                             "InputRating": "Great",
-                            "NumberOfInputs": 14
+                            "NumberOfInputs": 7
+                        }
+                    ],
+                    "MultiplierValue": 8
+                }
+            ],
+            "max_combo": 262,
+            "pfc": false,
+            "player_id": "caf17368-9557-4e79-93a5-5b7646cd3ea3",
+            "player_name": "chubbytgirl",
+            "score": 1411613,
+            "total_goods": 1,
+            "total_greats": 48,
+            "total_misses": 2,
+            "total_oks": 3,
+            "total_perfects": 540,
+            "update_epoch": 1798235219378,
+            "vibe_chains_hit": 5,
+            "vibe_chains_missed": 0,
+            "vibe_duration": 25.6127,
+            "vibe_times": [
+                71.9977,
+                141.8015,
+                229.0441,
+                269.3786,
+                357.1546
+            ],
+            "vibes": 5
+        },
+        {
+            "InputMults": [
+                {
+                    "goods": 16,
+                    "greats": 44,
+                    "misses": 3,
+                    "mult": 1,
+                    "oks": 8,
+                    "perfects": 33
+                },
+                {
+                    "goods": 12,
+                    "greats": 34,
+                    "misses": 1,
+                    "mult": 2,
+                    "oks": 5,
+                    "perfects": 33
+                },
+                {
+                    "goods": 6,
+                    "greats": 31,
+                    "misses": 0,
+                    "mult": 3,
+                    "oks": 6,
+                    "perfects": 15
+                },
+                {
+                    "goods": 37,
+                    "greats": 150,
+                    "misses": 2,
+                    "mult": 4,
+                    "oks": 12,
+                    "perfects": 123
+                },
+                {
+                    "goods": 1,
+                    "greats": 11,
+                    "misses": 0,
+                    "mult": 8,
+                    "oks": 0,
+                    "perfects": 9
+                }
+            ],
+            "average": -0.0428,
+            "base_score": 198135,
+            "cheated": false,
+            "create_epoch": 1798204654910,
+            "dnf": false,
+            "fc": false,
+            "holds_hit": 163,
+            "input_ratings": [
+                {
+                    "InputRatingCountPairs": [
+                        {
+                            "InputRating": "Perfect",
+                            "NumberOfInputs": 33
+                        },
+                        {
+                            "InputRating": "Great",
+                            "NumberOfInputs": 44
+                        },
+                        {
+                            "InputRating": "Good",
+                            "NumberOfInputs": 16
+                        },
+                        {
+                            "InputRating": "Ok",
+                            "NumberOfInputs": 8
+                        },
+                        {
+                            "InputRating": "Miss",
+                            "NumberOfInputs": 3
+                        }
+                    ],
+                    "MultiplierValue": 1
+                },
+                {
+                    "InputRatingCountPairs": [
+                        {
+                            "InputRating": "Perfect",
+                            "NumberOfInputs": 33
+                        },
+                        {
+                            "InputRating": "Great",
+                            "NumberOfInputs": 34
+                        },
+                        {
+                            "InputRating": "Good",
+                            "NumberOfInputs": 12
+                        },
+                        {
+                            "InputRating": "Ok",
+                            "NumberOfInputs": 5
+                        },
+                        {
+                            "InputRating": "Miss",
+                            "NumberOfInputs": 1
+                        }
+                    ],
+                    "MultiplierValue": 2
+                },
+                {
+                    "InputRatingCountPairs": [
+                        {
+                            "InputRating": "Perfect",
+                            "NumberOfInputs": 15
+                        },
+                        {
+                            "InputRating": "Great",
+                            "NumberOfInputs": 31
+                        },
+                        {
+                            "InputRating": "Good",
+                            "NumberOfInputs": 6
+                        },
+                        {
+                            "InputRating": "Ok",
+                            "NumberOfInputs": 6
+                        }
+                    ],
+                    "MultiplierValue": 3
+                },
+                {
+                    "InputRatingCountPairs": [
+                        {
+                            "InputRating": "Perfect",
+                            "NumberOfInputs": 123
+                        },
+                        {
+                            "InputRating": "Great",
+                            "NumberOfInputs": 150
+                        },
+                        {
+                            "InputRating": "Good",
+                            "NumberOfInputs": 37
+                        },
+                        {
+                            "InputRating": "Ok",
+                            "NumberOfInputs": 12
+                        },
+                        {
+                            "InputRating": "Miss",
+                            "NumberOfInputs": 2
+                        }
+                    ],
+                    "MultiplierValue": 4
+                },
+                {
+                    "InputRatingCountPairs": [
+                        {
+                            "InputRating": "Perfect",
+                            "NumberOfInputs": 9
+                        },
+                        {
+                            "InputRating": "Great",
+                            "NumberOfInputs": 11
                         },
                         {
                             "InputRating": "Good",
@@ -143,27 +327,25 @@
                     "MultiplierValue": 8
                 }
             ],
-            "max_combo": 536,
+            "max_combo": 163,
             "pfc": false,
-            "player_id": "caf17368-9557-4e79-93a5-5b7646cd3ea3",
-            "player_name": "chubbytgirl",
-            "score": 1555433,
-            "total_goods": 6,
-            "total_greats": 111,
-            "total_misses": 0,
-            "total_oks": 3,
-            "total_perfects": 577,
-            "update_epoch": 1798155474532,
-            "vibe_chains_hit": 4,
-            "vibe_chains_missed": 0,
-            "vibe_duration": 20.4133,
+            "player_id": "bf674aff-086f-42ef-8342-958e5961e8fd",
+            "player_name": "tiedamajiang",
+            "score": 801548,
+            "total_goods": 72,
+            "total_greats": 270,
+            "total_misses": 6,
+            "total_oks": 31,
+            "total_perfects": 213,
+            "update_epoch": 1798204654910,
+            "vibe_chains_hit": 3,
+            "vibe_chains_missed": 2,
+            "vibe_duration": 15.4033,
             "vibe_times": [
-                85.5111,
-                346.6611,
-                445.0794,
-                468.0256
+                183.3448,
+                409.6547
             ],
-            "vibes": 4
+            "vibes": 2
         }
     ],
     "vibe_chains": -1
