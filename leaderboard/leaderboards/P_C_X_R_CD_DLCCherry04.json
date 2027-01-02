@@ -960,14 +960,22 @@
                 {
                     "goods": 0,
                     "greats": 0,
-                    "misses": 0,
+                    "misses": 1,
                     "mult": 4,
                     "oks": 0,
-                    "perfects": 488
+                    "perfects": 537
+                },
+                {
+                    "goods": 0,
+                    "greats": 0,
+                    "misses": 0,
+                    "mult": 8,
+                    "oks": 0,
+                    "perfects": 86
                 }
             ],
-            "average": 0.0001,
-            "base_score": 179487,
+            "average": -0.0007,
+            "base_score": 223776,
             "cheated": false,
             "create_epoch": 1788399632222,
             "dnf": true,
@@ -1005,28 +1013,45 @@
                     "InputRatingCountPairs": [
                         {
                             "InputRating": "Perfect",
-                            "NumberOfInputs": 488
+                            "NumberOfInputs": 537
+                        },
+                        {
+                            "InputRating": "Miss",
+                            "NumberOfInputs": 1
                         }
                     ],
                     "MultiplierValue": 4
+                },
+                {
+                    "InputRatingCountPairs": [
+                        {
+                            "InputRating": "Perfect",
+                            "NumberOfInputs": 86
+                        }
+                    ],
+                    "MultiplierValue": 8
                 }
             ],
-            "max_combo": 518,
-            "pfc": true,
+            "max_combo": 653,
+            "pfc": false,
             "player_id": "33ef4b2e-4b43-4062-996f-46190bc2ce30",
             "player_name": "Salt",
-            "score": 112990,
+            "score": 162065,
             "total_goods": 0,
             "total_greats": 0,
-            "total_misses": 0,
+            "total_misses": 1,
             "total_oks": 0,
-            "total_perfects": 518,
-            "update_epoch": 1788441369498,
+            "total_perfects": 653,
+            "update_epoch": 1798332805148,
             "vibe_chains_hit": 3,
             "vibe_chains_missed": 0,
-            "vibe_duration": 0,
-            "vibe_times": [],
-            "vibes": 0
+            "vibe_duration": 15.1165,
+            "vibe_times": [
+                126.0047,
+                167.2553,
+                246.128
+            ],
+            "vibes": 3
         },
         {
             "InputMults": [
@@ -1060,11 +1085,11 @@
                     "misses": 1,
                     "mult": 4,
                     "oks": 0,
-                    "perfects": 429
+                    "perfects": 515
                 }
             ],
-            "average": 0.0002,
-            "base_score": 160506,
+            "average": 0.0057,
+            "base_score": 188145,
             "cheated": false,
             "create_epoch": 1787522065937,
             "dnf": true,
@@ -1102,7 +1127,7 @@
                     "InputRatingCountPairs": [
                         {
                             "InputRating": "Perfect",
-                            "NumberOfInputs": 429
+                            "NumberOfInputs": 515
                         },
                         {
                             "InputRating": "Miss",
@@ -1112,19 +1137,19 @@
                     "MultiplierValue": 4
                 }
             ],
-            "max_combo": 459,
+            "max_combo": 545,
             "pfc": false,
             "player_id": "b62ecd25-2b20-4f86-b696-b1f3eb18cb0e",
             "player_name": "Metashad",
-            "score": 99885,
+            "score": 118981,
             "total_goods": 0,
             "total_greats": 0,
             "total_misses": 1,
             "total_oks": 0,
-            "total_perfects": 459,
-            "update_epoch": 1794393447202,
-            "vibe_chains_hit": 2,
-            "vibe_chains_missed": 1,
+            "total_perfects": 545,
+            "update_epoch": 1798737628126,
+            "vibe_chains_hit": 3,
+            "vibe_chains_missed": 0,
             "vibe_duration": 0,
             "vibe_times": [],
             "vibes": 0
